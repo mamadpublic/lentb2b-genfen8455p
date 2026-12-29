@@ -14,7 +14,7 @@ Open http://localhost:8000. No JavaScript dependencies, backend, external fonts,
 
 ## انتشار / Deployment
 
-The page is static and suitable for GitHub Pages. After the project owner explicitly approves public publication, use a public repository on GitHub Free, and select **Settings → Pages → Deploy from a branch → main → /(root)**. Verify the returned public URL and add it to the owner's public profile or existing product pages as requested. Do not enable public sharing until approved. Add a canonical URL and sitemap only after the published URL is actually known.
+This repository contains two variants: the full buyer inquiry demo in the root, provided as downloadable source, and a noncommercial educational specification checker under `docs/`. GitHub Pages is configured from **main → /docs** for the educational project only. It does not place orders, process transactions, collect leads, or open sales messaging. Do not deploy the commercial inquiry variant to GitHub Pages; use a suitable business hosting service for that source. See [GitHub Pages usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
 ## Reference and claims
 
